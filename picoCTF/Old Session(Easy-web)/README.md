@@ -30,7 +30,7 @@ for admin site and a thing that is more important is a permanent value is true .
  in this point a normal user experince is end , I use curl command here to change a header and more specifically to change a cookie to make it
  send a specific session(and I select a session with a ID ) , so relationship between that three is : header have a cookie as a part of it and a cookie have a session data as a part of it.
 
-and congrat!!! you have now i site with html markup language and in it there is a flag 
+and congrat!!! you have now a site with html markup language and in it there is a flag 
 
 
 thank you for read my writeups!!!
